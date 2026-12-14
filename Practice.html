@@ -1,3 +1,13 @@
-<h1>こんにちは！</h1>
-<p>初めてのプログラミング</p>
-<button onclick="alert('やるじゃん！')">押してね</button>
+<h1>クリックげーむ</h1>
+<p id="score">0</p>
+<button onclick="add( )"> 押してね</button>
+<script>
+  let score = 0;
+
+  function add() {
+    score = score + 1;
+    document.getElementById("score").textContent = score;
+  }
+</script>
+
+
