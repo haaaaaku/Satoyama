@@ -15,14 +15,21 @@ h1{
   score{
     font-size:50;
   }
-  plus{
+  #banna{
     background-color:green;
   }
+  #ringo{
+    background-color:red;
+  }
+  #apple{
+    backgrond-color:purple;
+  }
+  <style>
 <h1>クリックげーむ</h1>
 <p id="score">0</p>
-<button onclick="add( )"> 押してね</button>
-<button onclick="reset()">無に還す</button>
-<button onclick="minus()">減少タイム</button>
+<button id="banana" onclick="add( )"> 押してね</button>
+<button id="ringo" onclick="reset()">無に還す</button>
+<button Id="apple" onclick="minus()">減少タイム</button>
 <script>
   let score = 0;
 
