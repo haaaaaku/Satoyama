@@ -1,12 +1,17 @@
 <h1>クリックげーむ</h1>
 <p id="score">0</p>
 <button onclick="add( )"> 押してね</button>
+<button onclick="reset()">無に還す</button>
 <script>
   let score = 0;
 
   function add() {
     score = score + 1;
     document.getElementById("score").textContent = score;
+  }
+  function reset(){
+    score=0;
+    document.getElementById("score").textContent=score;
   }
 </script>
 
